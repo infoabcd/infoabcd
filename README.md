@@ -37,7 +37,9 @@
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/devicon/html5.svg?height=48" alt="HTML5" height="48" />
 </p>
+
 ---
+
 <h3 align="center">系统</h3>
 <p align="center">
   <img src="https://api.iconify.design/skill-icons/kali-dark.svg?height=48" alt="Kali Linux" height="48" />
@@ -46,7 +48,9 @@
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/logos/archlinux.svg?height=48" alt="Arch Linux" height="48" />
 </p>
+
 ---
+
 <h3 align="center">框架</h3>
 <p align="center">
   <img src="https://api.iconify.design/skill-icons/react-dark.svg?height=48" alt="React" height="48" />
@@ -59,14 +63,18 @@
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/devicon/bootstrap.svg?height=48" alt="Bootstrap" height="48" />
 </p>
+
 ---
+
 <h3 align="center">室内设计(学习)</h3>
 <p align="center">
   <img src="https://api.iconify.design/logos/blender.svg?height=48" alt="Blender" height="48" />
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/freecad" alt="FreeCAD" width="48" height="48" />
 </p>
+
 ---
+
 <h3 align="center">软件</h3>
 <p align="center">
   <img src="https://api.iconify.design/devicon/sqlite.svg?height=48" alt="SQLite" height="48" />
@@ -77,14 +85,18 @@
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/logos/nginx.svg?height=48" alt="Nginx" height="48" />
 </p>
+
 ---
+
 <h3 align="center">测试</h3>
 <p align="center">
   <img src="https://api.iconify.design/logos/puppeteer.svg?height=48" alt="Puppeteer" height="48" />
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/logos/selenium.svg?height=48" alt="Selenium" height="48" />
 </p>
+
 ---
+
 <h3 align="center">Adobe</h3>
 <p align="center">
   <img src="https://api.iconify.design/logos/adobe-photoshop.svg?height=48" alt="Photoshop" height="48" />
@@ -93,7 +105,9 @@
   &nbsp;&nbsp;
   <img src="https://api.iconify.design/logos/adobe-after-effects.svg?height=48" alt="After Effects" height="48" />
 </p>
+
 ---
+
 <h3 align="center">PCB设计(非原理)</h3>
 <p align="center">
   <img src="https://cdn.simpleicons.org/kicad" alt="KiCad" width="48" height="48" />
